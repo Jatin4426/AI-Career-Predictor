@@ -19,10 +19,10 @@ st.set_page_config(
 # 1. Load Saved Model & Metrics
 @st.cache_resource
 def load_artifacts():
-    if not os.path.exists("models/career_model.pkl") or not os.path.exists("models/metrics.json"):
+    if not os.path.exists("career_model.pkl") or not os.path.exists("metrics.json"):
         return None, None
-    model = joblib.load("models/career_model.pkl")
-    with open("models/metrics.json", "r") as f:
+    model = joblib.load("career_model.pkl")
+    with open("metrics.json", "r") as f:
         metadata = json.load(f)
     return model, metadata
 
