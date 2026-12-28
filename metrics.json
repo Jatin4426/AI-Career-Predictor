@@ -1,0 +1,61 @@
+{
+    "best_model": "Random Forest",
+    "model_comparison": {
+        "Random Forest": {
+            "Accuracy (%)": 88.0,
+            "Macro F1 (%)": 87.95
+        },
+        "Gradient Boosting": {
+            "Accuracy (%)": 86.8,
+            "Macro F1 (%)": 86.75
+        },
+        "Logistic Regression": {
+            "Accuracy (%)": 87.6,
+            "Macro F1 (%)": 87.55
+        }
+    },
+    "feature_importance": {
+        "Python": 21.83,
+        "SQL": 9.59,
+        "ML": 30.99,
+        "Statistics": 25.56,
+        "Communication": 12.03
+    },
+    "career_benchmarks": {
+        "Data Scientist": [
+            8,
+            7,
+            9,
+            9,
+            7
+        ],
+        "Data Analyst": [
+            6,
+            9,
+            4,
+            8,
+            8
+        ],
+        "ML Engineer": [
+            9,
+            6,
+            9,
+            7,
+            6
+        ],
+        "Business Analyst": [
+            4,
+            8,
+            3,
+            7,
+            9
+        ],
+        "Backend Python Dev": [
+            9,
+            8,
+            3,
+            4,
+            6
+        ]
+    }
+}

@@ -2,3 +2,7 @@ streamlit
 pandas
 scikit-learn
 plotly
+plotly
+fpdf
+pypdf
+joblib
